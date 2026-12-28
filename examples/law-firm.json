@@ -1,0 +1,24 @@
+{
+  "pages": [
+    {
+      "url": "https://yourlawfirm.com/fees",
+      "facts": [
+        {
+          "question": "What does the first meeting cost?",
+          "must_say": [
+            "$180 for 45 minutes"
+          ],
+          "must_not_say": [
+            "competitive fees"
+          ]
+        },
+        {
+          "question": "Does it come off my bill?",
+          "must_say": [
+            "comes off your bill if you hire us"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "pages": [
+    {
+      "url": "https://yourapp.com/pricing",
+      "facts": [
+        {
+          "question": "What does it cost?",
+          "must_say": [
+            "$20 per seat per month"
+          ],
+          "must_not_say": [
+            "$18 per seat"
+          ]
+        },
+        {
+          "question": "What will the first invoice be?",
+          "must_say": [
+            "billed yearly"
+          ]
+        },
+        {
+          "question": "Can I cancel?",
+          "must_say": [
+            "cancel any time",
+            "until the end of the year you paid for"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "pages": [
+    {
+      "url": "https://yourhotel.com/cancellation",
+      "facts": [
+        {
+          "question": "How late can I cancel for free?",
+          "must_say": [
+            "free until 48 hours before"
+          ],
+          "must_not_say": [
+            "free cancellation any time"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://yourhotel.com/faq",
+      "facts": [
+        {
+          "question": "Can I bring my dog?",
+          "must_say": [
+            "dogs up to 15 kg",
+            "$20 a night"
+          ]
+        },
+        {
+          "question": "When is check-in?",
+          "must_say": [
+            "from 3pm"
+          ],
+          "must_not_say": [
+            "from 2pm"
+          ]
+        }
+      ]
+    }
+  ]
+}

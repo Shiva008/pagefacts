@@ -1,0 +1,40 @@
+{
+  "pages": [
+    {
+      "url": "https://decyden.com/pricing/",
+      "facts": [
+        {
+          "question": "What does each plan cost?",
+          "must_say": [
+            "$149",
+            "$399",
+            "$749"
+          ]
+        },
+        {
+          "question": "How many pages does the Fix cover?",
+          "must_say": [
+            "up to 10 pages"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://decyden.com/terms/",
+      "facts": [
+        {
+          "question": "What if nothing is wrong?",
+          "must_say": [
+            "you pay the price of the check"
+          ]
+        },
+        {
+          "question": "How long do I have to report a mistake?",
+          "must_say": [
+            "within 14 days of handover"
+          ]
+        }
+      ]
+    }
+  ]
+}
