@@ -14,7 +14,7 @@ It opens addresses that may come from strangers, and reads pages that may be hos
 - **Limits.** 700 KB for a page, counted after decompression, and 10 seconds.
 - **Nothing on the page runs.** HTML is read once, from start to end. A site's robots.txt rules never become regular expressions.
 - **Page text is treated as text.** Control characters are removed, and in Markdown reports it always sits in a code span, so a page can't add links or mention people.
-- **No dependencies, no install scripts, no tracking.**
+- **No dependencies, no install scripts, no tracking.** The optional MCP address in the README is a separate service on decyden.com. It receives the page address you ask it to test.
 
 ## If you run it on a server
 
