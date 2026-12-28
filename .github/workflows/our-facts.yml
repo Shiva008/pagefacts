@@ -1,0 +1,18 @@
+# We use it too. This tests the facts on decyden.com every Monday.
+name: Our own facts
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 7 * * 1'
+permissions:
+  contents: read
+jobs:
+  facts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: ./
+        with:
+          config: examples/decyden.json

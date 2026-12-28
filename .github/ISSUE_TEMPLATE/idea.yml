@@ -1,0 +1,11 @@
+name: An idea
+description: Something pagefacts should check or explain better
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes: { label: What went wrong for you?, description: A real case helps more than a feature name }
+    validations: { required: true }
+  - type: textarea
+    id: idea
+    attributes: { label: What would have helped? }

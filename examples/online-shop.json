@@ -1,0 +1,38 @@
+{
+  "pages": [
+    {
+      "url": "https://yourshop.com/returns",
+      "facts": [
+        {
+          "question": "How long do I have to return something?",
+          "must_say": [
+            "30 days"
+          ],
+          "must_not_say": [
+            "14 days"
+          ]
+        },
+        {
+          "question": "Who pays for the return?",
+          "must_say": [
+            "returns are free"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://yourshop.com/delivery",
+      "facts": [
+        {
+          "question": "When is delivery free?",
+          "must_say": [
+            "free over $60"
+          ],
+          "must_not_say": [
+            "free over $50"
+          ]
+        }
+      ]
+    }
+  ]
+}

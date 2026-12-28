@@ -1,0 +1,22 @@
+name: pagefacts
+description: Unit tests for the facts on your website. Fails when a price, refund rule or opening time is missing or out of date.
+author: Decyden
+branding: { icon: check-circle, color: blue }
+inputs:
+  config:
+    description: Path to your facts file
+    default: pagefacts.json
+  strict:
+    description: Set to true to also fail when a page has something to fix
+    default: 'false'
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env: # passed as variables, so nothing in them can run as a command
+        CONFIG: ${{ inputs.config }}
+        STRICT: ${{ inputs.strict }}
+      run: |
+        options=(--config "$CONFIG" --summary "$GITHUB_STEP_SUMMARY")
+        if [ "$STRICT" = "true" ]; then options+=(--strict); fi
+        node "$GITHUB_ACTION_PATH/src/cli.js" "${options[@]}"

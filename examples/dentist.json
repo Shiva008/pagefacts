@@ -1,0 +1,31 @@
+{
+  "pages": [
+    {
+      "url": "https://yourdentist.com/new-patients",
+      "facts": [
+        {
+          "question": "Are you taking new patients?",
+          "must_say": [
+            "taking new patients"
+          ]
+        },
+        {
+          "question": "What does a first visit cost?",
+          "must_say": [
+            "$120",
+            "exam and X-rays"
+          ],
+          "must_not_say": [
+            "affordable prices"
+          ]
+        },
+        {
+          "question": "Who do I call if it hurts?",
+          "must_say": [
+            "same-day emergency"
+          ]
+        }
+      ]
+    }
+  ]
+}

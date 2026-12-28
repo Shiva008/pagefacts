@@ -1,0 +1,24 @@
+{
+  "pages": [
+    {
+      "url": "https://yourcoach.com/packages",
+      "facts": [
+        {
+          "question": "What does the package cost?",
+          "must_say": [
+            "$900 for six sessions"
+          ]
+        },
+        {
+          "question": "Can I move a session?",
+          "must_say": [
+            "24 hours before"
+          ],
+          "must_not_say": [
+            "flexible rescheduling"
+          ]
+        }
+      ]
+    }
+  ]
+}

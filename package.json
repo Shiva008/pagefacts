@@ -1,0 +1,17 @@
+{
+  "name": "pagefacts",
+  "version": "1.0.0",
+  "description": "Unit tests for the facts on your website. Check that a page's price, refund rule or opening hours reach Google and AI tools in plain HTML.",
+  "type": "module",
+  "bin": { "pagefacts": "src/cli.js" },
+  "exports": "./src/index.js",
+  "files": ["src"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["seo", "aeo", "geo", "ai-search", "chatgpt", "content-testing", "website-testing", "robots-txt", "llm", "github-action", "cli"],
+  "author": "Shivam Nimbalkar (https://decyden.com/about/shivam-nimbalkar/)",
+  "homepage": "https://decyden.com/website-test/",
+  "repository": { "type": "git", "url": "git+https://github.com/Shiva008/pagefacts.git" },
+  "bugs": "https://github.com/Shiva008/pagefacts/issues",
+  "license": "MIT"
+}
