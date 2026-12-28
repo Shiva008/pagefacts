@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/banner.png" width="820" alt="pagefacts: unit tests for the facts on your website. The example shows one fact that passes and two that fail."></p>
 
 <p align="center">
-  <a href="https://github.com/Shiva008/pagefacts/actions/workflows/test.yml"><img src="https://github.com/Shiva008/pagefacts/actions/workflows/test.yml/badge.svg" alt="Test status"></a>
+  <a href="https://github.com/decydenhq/pagefacts/actions/workflows/test.yml"><img src="https://github.com/decydenhq/pagefacts/actions/workflows/test.yml/badge.svg" alt="Test status"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-1f43d8" alt="MIT licence"></a>
   <img src="https://img.shields.io/badge/dependencies-0-1f43d8" alt="No dependencies">
 </p>
@@ -17,7 +17,7 @@ It needs no API key, no account and no AI, and it gives no score out of 100.
 You need [Node.js](https://nodejs.org) 20 or newer, and Git.
 
 ```sh
-npx github:Shiva008/pagefacts yourshop.com/returns --say "30 days"
+npx github:decydenhq/pagefacts yourshop.com/returns --say "30 days"
 ```
 
 No terminal? [Copy a prompt for your AI assistant](#let-your-ai-assistant-do-it), or [test one page in your browser](https://decyden.com/website-test/?utm_source=github). It's free and asks for no email.
@@ -30,17 +30,17 @@ Copy this into Claude Code, Codex, Cursor or any assistant that can run commands
 My page: https://yourshop.com/returns
 
 Set up pagefacts for this page. It's a free tool that tests whether a web page
-states its key facts. Read https://github.com/Shiva008/pagefacts first.
+states its key facts. Read https://github.com/decydenhq/pagefacts first.
 
 1. Check that I have Node.js 20 or newer, and Git. If not, tell me and stop.
-2. Run: npx --yes github:Shiva008/pagefacts <my page> --all
+2. Run: npx --yes github:decydenhq/pagefacts <my page> --all
 3. Explain the result in plain words. Start with what could cost me customers.
 4. Suggest three to five questions customers ask about this page. Show me the
    answer the page gives now, and ask me if each one is right. Wait for my reply.
    Don't assume the page is correct, because it may be out of date.
 5. Write pagefacts.json with the answers I confirmed. Use short phrases such as
    "30 days". Put old prices and vague promises in must_not_say.
-6. Run: npx --yes github:Shiva008/pagefacts
+6. Run: npx --yes github:decydenhq/pagefacts
    For each FAIL, show me the exact line to change and the new wording.
 7. Ask if I want the weekly check on GitHub. Add it only if I say yes.
 
@@ -86,7 +86,7 @@ Make a file called `pagefacts.json`. Write the question a customer asks, then th
 Then run it in the same folder:
 
 ```sh
-npx github:Shiva008/pagefacts
+npx github:decydenhq/pagefacts
 ```
 
 ```text
@@ -123,7 +123,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: Shiva008/pagefacts@v1
+      - uses: decydenhq/pagefacts@v1
         with:
           config: pagefacts.json
 ```
@@ -175,7 +175,7 @@ const result = await testPage('https://yourshop.com/returns', {
 console.log(result.facts[0].ok);
 ```
 
-Install it with `npm install github:Shiva008/pagefacts`.
+Install it with `npm install github:decydenhq/pagefacts`.
 </details>
 
 <details>
@@ -211,6 +211,6 @@ The tool is free and nothing is held back for a paid version. If you'd rather ha
 
 ## Help out
 
-The easiest way is to [add an example for your trade](CONTRIBUTING.md#add-an-example). It's one small file, and you don't need to write code. If a result looks wrong, [tell us which page](https://github.com/Shiva008/pagefacts/issues/new/choose).
+The easiest way is to [add an example for your trade](CONTRIBUTING.md#add-an-example). It's one small file, and you don't need to write code. If a result looks wrong, [tell us which page](https://github.com/decydenhq/pagefacts/issues/new/choose).
 
 [MIT licence](LICENSE). Use it at work, change it, sell what you build with it. The Decyden name and logo aren't part of the licence.

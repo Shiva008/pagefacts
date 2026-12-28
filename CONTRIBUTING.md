@@ -13,12 +13,12 @@ No code needed. Pick a trade that isn't in [`examples`](examples) yet, such as a
 
 ## Report a wrong result
 
-[Open an issue](https://github.com/Shiva008/pagefacts/issues/new/choose) with the page address, what pagefacts said and what you expected.
+[Open an issue](https://github.com/decydenhq/pagefacts/issues/new/choose) with the page address, what pagefacts said and what you expected.
 
 ## Change the code
 
 ```sh
-git clone https://github.com/Shiva008/pagefacts.git
+git clone https://github.com/decydenhq/pagefacts.git
 cd pagefacts
 npm test
 node src/cli.js decyden.com

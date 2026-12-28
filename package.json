@@ -11,7 +11,7 @@
   "keywords": ["seo", "aeo", "geo", "ai-search", "chatgpt", "content-testing", "website-testing", "robots-txt", "llm", "github-action", "cli"],
   "author": "Shivam Nimbalkar (https://decyden.com/about/shivam-nimbalkar/)",
   "homepage": "https://decyden.com/website-test/",
-  "repository": { "type": "git", "url": "git+https://github.com/Shiva008/pagefacts.git" },
-  "bugs": "https://github.com/Shiva008/pagefacts/issues",
+  "repository": { "type": "git", "url": "git+https://github.com/decydenhq/pagefacts.git" },
+  "bugs": "https://github.com/decydenhq/pagefacts/issues",
   "license": "MIT"
 }

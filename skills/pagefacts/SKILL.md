@@ -5,7 +5,7 @@ description: Test that a web page states its key facts, such as prices, refund r
 
 # pagefacts
 
-Run `npx github:Shiva008/pagefacts <page> --json`. It needs Node.js 20 or newer. Exit codes: 0 all good, 1 a test failed, 2 a page couldn't be tested.
+Run `npx github:decydenhq/pagefacts <page> --json`. It needs Node.js 20 or newer. Exit codes: 0 all good, 1 a test failed, 2 a page couldn't be tested.
 
 ## Write a facts file
 

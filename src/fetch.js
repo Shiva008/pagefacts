@@ -10,7 +10,7 @@ import dns from 'node:dns';
 import net from 'node:net';
 import zlib from 'node:zlib';
 
-export const USER_AGENT = 'pagefacts/1.0 (+https://github.com/Shiva008/pagefacts)';
+export const USER_AGENT = 'pagefacts/1.0 (+https://github.com/decydenhq/pagefacts)';
 export const LIMITS = { bytes: 700_000, ms: 10_000, redirects: 4 };
 
 const PRIVATE_NAME = /(?:^|\.)(?:localhost|local|localdomain|internal|intranet|lan|home|corp|private|test|example|invalid|onion|arpa|alt)$/i;

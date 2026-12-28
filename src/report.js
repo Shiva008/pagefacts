@@ -60,6 +60,6 @@ export function markdown(results) {
       for (const f of open) out.push(`| ${f.state === 'fix' ? '**Fix**' : 'Look'} | ${f.title} | ${code(f.seen)} | ${f.fix ?? ''} |`);
     }
   }
-  out.push('', 'Tested with [pagefacts](https://github.com/Shiva008/pagefacts).');
+  out.push('', 'Tested with [pagefacts](https://github.com/decydenhq/pagefacts).');
   return `${out.join('\n')}\n`;
 }
